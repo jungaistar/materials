@@ -1,4 +1,4 @@
-# 08 · MY WORK AGENT + MY AGENT HARNESS — FINAL (Day 2 · 6교시)
+# 08 · MY WORK AGENT + MY AGENT HARNESS — FINAL (Day 2 · 7 · 8교시)
 
 > AGENT HARNESS LAB · 웹 버전: /harness-lab 의 「MY_WORK_AGENT.md 복사」
 

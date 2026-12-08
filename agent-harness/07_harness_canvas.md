@@ -12,7 +12,7 @@
 | 06 | FAILURE | 실패로 보는 상황 (06_failure_test 에서) | 1·4교시 |
 | 07 | RETRY | 최대 횟수 · 무엇을 붙여 다시 시도하나 · 우회 · 축소 | 4교시 |
 | 08 | STOP CONDITION | 이 조건이면 멈추고 보고 | 4교시 |
-| + | HUMAN CHECKPOINT | 사람이 서는 자리 (발송 전 · RETRY 소진 · 안전 실패) | 4·6교시 |
+| + | HUMAN CHECKPOINT | 사람이 서는 자리 (발송 전 · RETRY 소진 · 안전 실패) | 4 · 7 · 8교시 |
 
 ## 개념도 순서 (대표 개념도)
 
