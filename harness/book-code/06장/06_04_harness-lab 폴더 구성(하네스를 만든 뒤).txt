@@ -1,0 +1,11 @@
+harness-lab/
+├── CLAUDE.md                              # 호출 조건 + 변경 이력
+├── .claude/
+│   ├── agents/
+│   │   ├── classifier.md
+│   │   ├── drafter.md
+│   │   └── reviewer.md
+│   └── skills/
+│       ├── reply-style/SKILL.md           # 답장 문체 · 규칙
+│       └── mail-reply-orchestrator/SKILL.md
+└── inbox/

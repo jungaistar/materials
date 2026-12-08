@@ -1,0 +1,17 @@
+harness-lab-review/
+├── .claude/
+│   ├── agents/
+│   │   ├── security-reviewer.md · perf-reviewer.md
+│   │   ├── correctness-reviewer.md · maintain-reviewer.md
+│   │   └── review-verifier.md          # 반박 검증 담당
+│   └── skills/
+│       ├── review-team/
+│       │   ├── SKILL.md
+│       │   └── references/severity.md  # 심각도 기준
+│       └── feedback-team/              # 교육 예 — 과제 피드백
+│           ├── SKILL.md
+│           └── references/rubric.md · tone.md
+└── _workspace/
+    ├── 00_input/changes.diff · files.txt
+    ├── 01_workflow_result.json
+    └── 02_review-team_findings.md      # 결과물

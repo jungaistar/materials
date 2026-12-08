@@ -1,0 +1,17 @@
+harness-lab-web/
+├── CLAUDE.md                         # 하네스 안내와 변경 이력
+├── web/                              # 화면 코드(이미 있는 앱)
+├── server/                           # 서버 코드(이미 있는 앱)
+├── .claude/
+│   ├── agents/
+│   │   ├── analyst.md                # 요구사항 · API 계약
+│   │   ├── backend-dev.md            # 서버 구현
+│   │   ├── frontend-dev.md           # 화면 구현
+│   │   └── qa-inspector.md           # 연결 지점 대조
+│   └── skills/
+│       └── web-feature-team/SKILL.md # 오케스트레이터
+└── _workspace/
+    ├── 00_input/request.md
+    ├── 01_analyst_requirements.md
+    ├── 01_analyst_api-contract.md
+    └── 03_qa-inspector_report.md

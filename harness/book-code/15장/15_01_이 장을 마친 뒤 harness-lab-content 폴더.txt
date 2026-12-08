@@ -1,0 +1,18 @@
+harness-lab-content/
+├── sources/                         # 입력: 설명서 · 출시 노트 · 인터뷰 메모
+├── .claude/
+│   ├── agents/
+│   │   ├── researcher.md            # 자료 한 묶음에서 주장을 뽑는다
+│   │   ├── fact-checker.md          # 주장 한 건을 원문과 대조해 반박한다
+│   │   ├── writer.md                # 장부의 주장만으로 글을 쓰고 고친다
+│   │   └── editor.md                # 문체 · 장부 대조로 판정만 한다
+│   └── skills/
+│       ├── house-style/SKILL.md     # 지식 스킬: 문체 · 금지어 · 분량
+│       └── content-team/SKILL.md    # 오케스트레이터
+├── _workspace/
+│   ├── 01_researcher_claims.md      # 출처 장부
+│   ├── 02_writer_draft.md · _v2 · _v3
+│   └── 03_editor_review.md
+└── out/
+    ├── article.md                   # 최종 글
+    └── publish-check.md             # 사람이 확인할 목록

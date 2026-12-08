@@ -1,0 +1,4 @@
+이 폴더에 README.md 를 만들어줘.
+제목은 harness-lab 이고 [하네스 v2 로 에이전트 팀을 실습하는 폴더]라는 설명과
+에이전트는 .claude/agents/, 스킬은 .claude/skills/, 중간 결과물은 _workspace/ 에
+둔다는 세 줄을 넣어줘.

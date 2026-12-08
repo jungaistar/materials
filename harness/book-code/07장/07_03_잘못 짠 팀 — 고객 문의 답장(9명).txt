@@ -1,0 +1,10 @@
+1. reader       메일을 읽고 내용을 요약해 둔다
+2. classifier   메일을 읽고 유형을 나눈다
+3. type-checker 메일을 읽고 유형이 맞는지 다시 나눈다
+4. drafter      유형별 답장 초안을 쓴다
+5. stylist      초안의 말투를 회사 문체로 바꾼다
+6. speller      초안의 맞춤법을 고친다
+7. reviewer     초안을 검토하고 틀린 곳은 직접 고친다
+8. final-check  reviewer 가 본 것을 한 번 더 본다
+9. supervisor   위 여덟 명에게 일을 나눠 주고 진행을 챙긴다
+도구: 모두 적지 않음

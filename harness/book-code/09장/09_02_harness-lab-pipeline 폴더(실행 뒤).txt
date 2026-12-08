@@ -1,0 +1,9 @@
+harness-lab-pipeline/
+├── sources/
+│   └── memo.md                         # 입력: 사실 메모
+├── _workspace/
+│   ├── 01_researcher_facts.md          # 조사 결과(출처 포함)
+│   ├── 02_writer_draft.md              # 초안
+│   └── 03_editor_changes.md            # 고친 곳 목록
+└── out/
+    └── notice.md                       # 최종 안내문

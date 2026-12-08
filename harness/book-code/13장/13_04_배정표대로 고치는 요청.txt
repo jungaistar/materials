@@ -1,0 +1,3 @@
+.claude/agents/ 의 classifier 는 sonnet, drafter 는 sonnet, reviewer 는 opus 로 model 줄을 고쳐줘.
+model 줄 바로 위에 「# 모델: [일의 성격]이라 [모델]」 모양의 주석을 한 줄씩 달아줘.
+본문과 다른 칸은 건드리지 말고 오케스트레이터 스킬에 model 을 넘기는 곳이 있으면 지우기 전에 나에게 먼저 보여줘.

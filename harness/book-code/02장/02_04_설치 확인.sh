@@ -1,0 +1,2 @@
+claude --version
+claude doctor

@@ -1,0 +1,1 @@
+summarizer 에이전트로 notes/meeting-1205.md 를 요약해서 _workspace/summary.md 에 남겨줘.

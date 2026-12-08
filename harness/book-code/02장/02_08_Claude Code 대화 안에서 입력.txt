@@ -1,0 +1,2 @@
+/plugin marketplace add revfactory/harness
+/plugin install harness@harness-marketplace

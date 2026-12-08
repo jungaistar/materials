@@ -1,0 +1,8 @@
+harness-lab/
+├── .claude/
+│   └── agents/
+│       ├── summarizer.md      # 이 장에서 만든다
+│       └── reviewer.md        # 이 장에서 만든다
+├── notes/
+│   └── meeting-1205.md        # 실습 입력
+└── _workspace/                # 에이전트가 남기는 결과물

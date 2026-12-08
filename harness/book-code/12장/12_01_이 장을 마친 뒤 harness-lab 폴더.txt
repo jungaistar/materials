@@ -1,0 +1,11 @@
+harness-lab/
+├── .claude/
+│   ├── agents/
+│   │   ├── summarizer.md · reviewer.md   # 3장
+│   │   └── fact-checker.md               # 이 장 — 반박 검증 담당
+│   └── skills/
+│       ├── meeting-team/SKILL.md            # 4장 — 이 장에서 고친다
+│       └── lesson-intro-panel/SKILL.md      # 이 장 — 심사위원단
+└── _workspace/
+    ├── verdicts.md         # 검토 항목별 판정
+    └── panel_verdict.md    # 시안별 심사 결과

@@ -1,0 +1,2 @@
+git diff [기준 브랜치]...HEAD > _workspace/00_input/changes.diff
+git diff --name-only [기준 브랜치]...HEAD > _workspace/00_input/files.txt

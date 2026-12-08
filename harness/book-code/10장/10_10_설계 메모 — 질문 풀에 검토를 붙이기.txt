@@ -1,0 +1,4 @@
+분류: ask-experts 배정표 → [전문가 하나 또는 둘]
+생산: [전문가] → _workspace/01_[전문가]_answer.md
+검토: reviewer + [근거 조항 확인 기준 파일] → PASS · FIX · REDO
+반복: FIX 면 같은 전문가에게 최대 두 번 · 그 뒤에는 사람에게 넘김

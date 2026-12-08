@@ -1,0 +1,5 @@
+~/.claude/projects/<프로젝트>/memory/
+├── MEMORY.md             # 목차 — 메모 하나에 한 줄
+├── user_role.md          # 메모 하나
+├── feedback_testing.md   # 메모 하나
+└── ...

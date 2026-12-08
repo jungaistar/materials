@@ -1,0 +1,5 @@
+harness-lab/
+└── inbox/
+    ├── mail-01.txt     # 배송 문의
+    ├── mail-02.txt     # 환불 요청
+    └── mail-03.txt     # 제품 사용법 질문

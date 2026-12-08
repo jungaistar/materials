@@ -1,0 +1,9 @@
+harness-lab/
+├── .claude/
+│   ├── agents/
+│   │   ├── summarizer.md            # 3장에서 만든 요약 담당
+│   │   └── reviewer.md              # 3장에서 만든 검토 담당
+│   └── skills/
+│       ├── meeting-notes/SKILL.md   # 이 장 — 회의록 형식과 규칙
+│       └── meeting-team/SKILL.md    # 이 장 — 누구에게 어떤 순서로
+└── _workspace/                      # 실행하면 생기는 중간 결과물

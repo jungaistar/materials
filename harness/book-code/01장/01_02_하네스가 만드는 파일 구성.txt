@@ -1,0 +1,11 @@
+내-프로젝트/
+├── CLAUDE.md                       # 짧은 안내판 — 하네스가 있다는 것과 변경 이력
+├── .claude/
+│   ├── agents/                     # 누가 일하는가 — 에이전트마다 파일 하나
+│   │   ├── classifier.md
+│   │   ├── drafter.md
+│   │   └── reviewer.md
+│   └── skills/                     # 어떻게 일하는가 — 스킬마다 폴더 하나
+│       ├── mail-team/SKILL.md      # 오케스트레이터: 누구에게 어떤 순서로
+│       └── reply-style/SKILL.md    # 답장 문체 같은 전문 지식
+└── _workspace/                     # 에이전트끼리 주고받는 중간 결과물

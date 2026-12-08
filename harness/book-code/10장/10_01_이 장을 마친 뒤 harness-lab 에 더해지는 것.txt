@@ -1,0 +1,14 @@
+harness-lab/
+├── docs/rules/                    # 전문가가 근거로 읽는 사내 규정
+│   ├── legal.md · accounting.md · hr.md
+├── .claude/
+│   ├── agents/
+│   │   ├── legal-expert.md · accounting-expert.md · hr-expert.md
+│   │   ├── notice-writer.md
+│   │   └── reviewer.md            # 3장 파일을 넓힌다
+│   └── skills/
+│       ├── ask-experts/SKILL.md
+│       └── notice-team/
+│           ├── SKILL.md
+│           └── references/criteria.md
+└── _workspace/
