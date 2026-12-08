@@ -20,7 +20,7 @@ const SCORE = { type: 'object', required: ['scores'], properties: {
       index: { type: 'integer' }, score: { type: 'number' },
       evidence: { type: 'string' } } } } } }
 const judged = (await parallel(Array.from({ length: args.judgeCount ?? 3 }, (_, j) => () =>
-  agent(`학습목표와 맞는가 · 정해진 시간 안에 끝나는가 · 준비물이 현실적인가를 기준으로 시안마다 10점 만점 점수를 주고 시안의 문장을 근거로 들어라:\n${drafts.map((d, i) => `[${i}] ${d}`).join('\n---\n')}`,
+  agent(`학습목표와 맞는가 · 정해진 시간 안에 끝나는가 · 준비물이 현실적인가를 기준으로 시안마다 10점 만점 점수를 주고 시안의 문장을 근거로 들어라.\n수업 조건: ${args.brief}\n${drafts.map((d, i) => `[${i}] ${d}`).join('\n---\n')}`,
     { label: `심사:${j}`, phase: '심사', schema: SCORE })))).filter(Boolean)
 if (!judged.length) return { error: '완료된 심사 결과가 없습니다.', drafts }
 
@@ -30,6 +30,6 @@ const ranked = drafts.map((_, i) => {
   return { index: i, average: s.length ? s.reduce((a, b) => a + b, 0) / s.length : 0 }
 })
 const winner = ranked.reduce((best, x) => x.average > best.average ? x : best).index
-const final = await agent(`최고점 시안을 바탕으로 최종안을 써라. 다른 시안의 장점도 필요한 곳에 더하라.\n최고점 시안:\n${drafts[winner]}\n심사평:\n${JSON.stringify(judged)}`,
+const final = await agent(`최고점 시안을 바탕으로 최종안을 써라. 다른 시안의 장점도 필요한 곳에 더하라.\n수업 조건: ${args.brief}\n최고점 시안:\n${drafts[winner]}\n심사평:\n${JSON.stringify(judged)}`,
   { phase: '종합' })
 return { angles, drafts, judged, ranked, winner, final }
